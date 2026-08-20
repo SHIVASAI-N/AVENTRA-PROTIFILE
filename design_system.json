@@ -1,0 +1,136 @@
+{
+  "displayName": "Cinematic Noir",
+  "styleGuidelines": "## Brand & Style\n\nThis design system is built for AVENTRA, a creative agency that demands a high-end, cinematic presence. The brand personality is authoritative, sophisticated, and visionary. It avoids the cluttered \"startup\" aesthetic in favor of a **Minimalist / Luxury Corporate** style that emphasizes the scale and quality of the creative work.\n\nThe visual narrative is driven by extreme contrast, expansive whitespace, and meticulous attention to detail. Every element should feel curated and intentional, evoking the feeling of a prestige film title sequence or a luxury editorial spread. The UI recedes to let the agency\u2019s creative portfolio take center stage.\n\n## Layout & Spacing\n\nThis design system utilizes a **12-column fixed grid** on desktop, centered within a maximum width of 1440px. The philosophy is \"Less is More\"\u2014generous vertical spacing (Section Padding) is mandatory to create a sense of prestige and allow content to \"breathe.\"\n\n- **Desktop:** 80px side margins provide a frame for the content.\n- **Rhythm:** All spacing must be a multiple of 8px.\n- **Reflow:** For tablet, margins reduce to 40px. For mobile, margins reduce to 24px and typography scales down aggressively to maintain the \"editorial\" layout without horizontal overflow.\n\n## Elevation & Depth\n\nHierarchy is established through **Tonal Layers** and **Low-contrast Outlines** rather than traditional shadows.\n\n- **Background:** Primary Black (#0A0A0A).\n- **Surface:** Graphite (#1A1A1A) is used for cards or sections that need to lift slightly from the background.\n- **Borders:** Use thin (1px) borders in Platinum at 10-15% opacity to define zones. This creates a \"blueprint\" feel that is sophisticated and technical.\n- **Glassmorphism:** Reserved exclusively for navigation bars and overlays. Use a backdrop blur of 20px with a 5% Platinum tint to maintain the cinematic \"frost\" look without being distracting.\n\n## Components\n\n### Buttons\n- **Primary:** Sharp corners, Platinum background, Primary Black text. Hover state shifts to Deep Electric Blue with a slight horizontal expansion transition.\n- **Ghost:** Thin Platinum border (1px), Platinum text. No background.\n\n### Cards & Containers\n- Cards should have no background by default, defined only by 1px Platinum borders at low opacity. On hover, the background can transition to a subtle Graphite tint (#1A1A1A).\n\n### Input Fields\n- Underline style only. A 1px Platinum line that thickens or changes to Deep Electric Blue upon focus. Labels should use `label-caps` typography.\n\n### Progress & Loading\n- High-precision, thin lines. Avoid \"bouncing\" animations; use slow, linear fades or steady-state fills to maintain the \"cinematic\" tempo.\n\n### Navigation\n- Top-anchored, full-width. Use the glassmorphism effect (blur) to ensure text remains legible as the user scrolls over portfolio imagery.",
+  "theme": {
+    "colorMode": "DARK",
+    "font": "MONTSERRAT",
+    "customColor": "#0a0a0a",
+    "headlineFont": "MONTSERRAT",
+    "bodyFont": "HANKEN_GROTESK",
+    "labelFont": "JETBRAINS_MONO",
+    "namedColors": {
+      "background": "#131313",
+      "error": "#ffb4ab",
+      "error_container": "#93000a",
+      "inverse_on_surface": "#303030",
+      "inverse_primary": "#5f5e5e",
+      "inverse_surface": "#e4e2e1",
+      "on_background": "#e4e2e1",
+      "on_error": "#690005",
+      "on_error_container": "#ffdad6",
+      "on_primary": "#313030",
+      "on_primary_container": "#7b7979",
+      "on_primary_fixed": "#1c1b1b",
+      "on_primary_fixed_variant": "#474646",
+      "on_secondary": "#2f3131",
+      "on_secondary_container": "#b5b5b5",
+      "on_secondary_fixed": "#1a1c1c",
+      "on_secondary_fixed_variant": "#454747",
+      "on_surface": "#e4e2e1",
+      "on_surface_variant": "#c4c7c7",
+      "on_tertiary": "#002c70",
+      "on_tertiary_container": "#4775da",
+      "on_tertiary_fixed": "#001946",
+      "on_tertiary_fixed_variant": "#00419e",
+      "outline": "#8e9192",
+      "outline_variant": "#444748",
+      "primary": "#c9c6c5",
+      "primary_container": "#0a0a0a",
+      "primary_fixed": "#e5e2e1",
+      "primary_fixed_dim": "#c9c6c5",
+      "secondary": "#c6c6c6",
+      "secondary_container": "#454747",
+      "secondary_fixed": "#e2e2e2",
+      "secondary_fixed_dim": "#c6c6c6",
+      "surface": "#131313",
+      "surface_bright": "#393939",
+      "surface_container": "#1f2020",
+      "surface_container_high": "#2a2a2a",
+      "surface_container_highest": "#353535",
+      "surface_container_low": "#1b1c1c",
+      "surface_container_lowest": "#0e0e0e",
+      "surface_dim": "#131313",
+      "surface_tint": "#c9c6c5",
+      "surface_variant": "#353535",
+      "tertiary": "#b1c5ff",
+      "tertiary_container": "#000822",
+      "tertiary_fixed": "#dae2ff",
+      "tertiary_fixed_dim": "#b1c5ff"
+    },
+    "designMd": "---\nname: Cinematic Noir\ncolors:\n  surface: '#131313'\n  surface-dim: '#131313'\n  surface-bright: '#393939'\n  surface-container-lowest: '#0e0e0e'\n  surface-container-low: '#1b1c1c'\n  surface-container: '#1f2020'\n  surface-container-high: '#2a2a2a'\n  surface-container-highest: '#353535'\n  on-surface: '#e4e2e1'\n  on-surface-variant: '#c4c7c7'\n  inverse-surface: '#e4e2e1'\n  inverse-on-surface: '#303030'\n  outline: '#8e9192'\n  outline-variant: '#444748'\n  surface-tint: '#c9c6c5'\n  primary: '#c9c6c5'\n  on-primary: '#313030'\n  primary-container: '#0a0a0a'\n  on-primary-container: '#7b7979'\n  inverse-primary: '#5f5e5e'\n  secondary: '#c6c6c6'\n  on-secondary: '#2f3131'\n  secondary-container: '#454747'\n  on-secondary-container: '#b5b5b5'\n  tertiary: '#b1c5ff'\n  on-tertiary: '#002c70'\n  tertiary-container: '#000822'\n  on-tertiary-container: '#4775da'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#e5e2e1'\n  primary-fixed-dim: '#c9c6c5'\n  on-primary-fixed: '#1c1b1b'\n  on-primary-fixed-variant: '#474646'\n  secondary-fixed: '#e2e2e2'\n  secondary-fixed-dim: '#c6c6c6'\n  on-secondary-fixed: '#1a1c1c'\n  on-secondary-fixed-variant: '#454747'\n  tertiary-fixed: '#dae2ff'\n  tertiary-fixed-dim: '#b1c5ff'\n  on-tertiary-fixed: '#001946'\n  on-tertiary-fixed-variant: '#00419e'\n  background: '#131313'\n  on-background: '#e4e2e1'\n  surface-variant: '#353535'\ntypography:\n  display-lg:\n    fontFamily: Montserrat\n    fontSize: 84px\n    fontWeight: '700'\n    lineHeight: 92px\n    letterSpacing: -0.04em\n  display-sm:\n    fontFamily: Montserrat\n    fontSize: 56px\n    fontWeight: '700'\n    lineHeight: 64px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: Montserrat\n    fontSize: 40px\n    fontWeight: '600'\n    lineHeight: 48px\n    letterSpacing: -0.01em\n  headline-md:\n    fontFamily: Montserrat\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: 40px\n    letterSpacing: 0em\n  body-lg:\n    fontFamily: Hanken Grotesk\n    fontSize: 20px\n    fontWeight: '400'\n    lineHeight: 32px\n    letterSpacing: 0.01em\n  body-md:\n    fontFamily: Hanken Grotesk\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n    letterSpacing: 0.01em\n  label-caps:\n    fontFamily: JetBrains Mono\n    fontSize: 12px\n    fontWeight: '500'\n    lineHeight: 16px\n    letterSpacing: 0.2em\n  display-lg-mobile:\n    fontFamily: Montserrat\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: 52px\n    letterSpacing: -0.02em\nspacing:\n  unit: 8px\n  container-max: 1440px\n  gutter: 32px\n  margin-desktop: 80px\n  section-padding: 120px\n---\n\n## Brand & Style\n\nThis design system is built for AVENTRA, a creative agency that demands a high-end, cinematic presence. The brand personality is authoritative, sophisticated, and visionary. It avoids the cluttered \"startup\" aesthetic in favor of a **Minimalist / Luxury Corporate** style that emphasizes the scale and quality of the creative work.\n\nThe visual narrative is driven by extreme contrast, expansive whitespace, and meticulous attention to detail. Every element should feel curated and intentional, evoking the feeling of a prestige film title sequence or a luxury editorial spread. The UI recedes to let the agency\u2019s creative portfolio take center stage.\n\n## Colors\n\nThe palette is strictly monochromatic with a singular, high-precision accent. \n\n- **Primary (Obsidian Black):** Used for the bedrock of the UI. It provides the \"cinematic\" depth and allows high-resolution imagery to pop.\n- **Secondary (Platinum):** Used for primary typography, borders, and high-emphasis structural elements. It provides a metallic, premium contrast against the black.\n- **Accent (Deep Electric Blue):** Reserved for critical interactive moments (e.g., active states, CTA highlights). It should occupy less than 2% of any given screen.\n- **Neutrals (Graphite/Charcoal):** Used for secondary text and subtle container distinctions to maintain hierarchy without breaking the dark-mode immersion.\n\n## Typography\n\nThe typography strategy relies on dramatic scale shifts. \n\n**Montserrat** is used for headings to provide a geometric, bold, and modern feel that echoes high-end fashion and architectural branding. It should be tracked tightly in large sizes to feel more cohesive and impactful.\n\n**Hanken Grotesk** serves as the functional workhorse. Its contemporary design ensures legibility in dense descriptions without sacrificing the \"studio\" aesthetic.\n\n**JetBrains Mono** is introduced as a utility font for labels and metadata. This adds a subtle \"technical/production\" layer to the UI, suggesting the precision of the agency\u2019s creative process.\n\n## Layout & Spacing\n\nThis design system utilizes a **12-column fixed grid** on desktop, centered within a maximum width of 1440px. The philosophy is \"Less is More\"\u2014generous vertical spacing (Section Padding) is mandatory to create a sense of prestige and allow content to \"breathe.\"\n\n- **Desktop:** 80px side margins provide a frame for the content.\n- **Rhythm:** All spacing must be a multiple of 8px.\n- **Reflow:** For tablet, margins reduce to 40px. For mobile, margins reduce to 24px and typography scales down aggressively to maintain the \"editorial\" layout without horizontal overflow.\n\n## Elevation & Depth\n\nHierarchy is established through **Tonal Layers** and **Low-contrast Outlines** rather than traditional shadows.\n\n- **Background:** Primary Black (#0A0A0A).\n- **Surface:** Graphite (#1A1A1A) is used for cards or sections that need to lift slightly from the background.\n- **Borders:** Use thin (1px) borders in Platinum at 10-15% opacity to define zones. This creates a \"blueprint\" feel that is sophisticated and technical.\n- **Glassmorphism:** Reserved exclusively for navigation bars and overlays. Use a backdrop blur of 20px with a 5% Platinum tint to maintain the cinematic \"frost\" look without being distracting.\n\n## Shapes\n\nThe design system adopts a **Sharp (0px)** approach. Rectilinear forms reinforce the professional, architectural, and serious nature of the agency. The only exception to the \"no rounding\" rule is the use of circular icons or profile avatars. All structural elements\u2014buttons, cards, and input fields\u2014must remain perfectly square to maintain the cinematic grit.\n\n## Components\n\n### Buttons\n- **Primary:** Sharp corners, Platinum background, Primary Black text. Hover state shifts to Deep Electric Blue with a slight horizontal expansion transition.\n- **Ghost:** Thin Platinum border (1px), Platinum text. No background.\n\n### Cards & Containers\n- Cards should have no background by default, defined only by 1px Platinum borders at low opacity. On hover, the background can transition to a subtle Graphite tint (#1A1A1A).\n\n### Input Fields\n- Underline style only. A 1px Platinum line that thickens or changes to Deep Electric Blue upon focus. Labels should use `label-caps` typography.\n\n### Progress & Loading\n- High-precision, thin lines. Avoid \"bouncing\" animations; use slow, linear fades or steady-state fills to maintain the \"cinematic\" tempo.\n\n### Navigation\n- Top-anchored, full-width. Use the glassmorphism effect (blur) to ensure text remains legible as the user scrolls over portfolio imagery.",
+    "colorVariant": "FIDELITY",
+    "overridePrimaryColor": "#0a0a0a",
+    "overrideSecondaryColor": "#e5e5e5",
+    "overrideTertiaryColor": "#0047ab",
+    "overrideNeutralColor": "#262626",
+    "spacingScale": 2,
+    "typography": {
+      "body-lg": {
+        "fontFamily": "Hanken Grotesk",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "lineHeight": "32px",
+        "letterSpacing": "0.01em"
+      },
+      "body-md": {
+        "fontFamily": "Hanken Grotesk",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "0.01em"
+      },
+      "display-lg": {
+        "fontFamily": "Montserrat",
+        "fontSize": "84px",
+        "fontWeight": "700",
+        "lineHeight": "92px",
+        "letterSpacing": "-0.04em"
+      },
+      "display-lg-mobile": {
+        "fontFamily": "Montserrat",
+        "fontSize": "48px",
+        "fontWeight": "700",
+        "lineHeight": "52px",
+        "letterSpacing": "-0.02em"
+      },
+      "display-sm": {
+        "fontFamily": "Montserrat",
+        "fontSize": "56px",
+        "fontWeight": "700",
+        "lineHeight": "64px",
+        "letterSpacing": "-0.02em"
+      },
+      "headline-lg": {
+        "fontFamily": "Montserrat",
+        "fontSize": "40px",
+        "fontWeight": "600",
+        "lineHeight": "48px",
+        "letterSpacing": "-0.01em"
+      },
+      "headline-md": {
+        "fontFamily": "Montserrat",
+        "fontSize": "32px",
+        "fontWeight": "600",
+        "lineHeight": "40px",
+        "letterSpacing": "0em"
+      },
+      "label-caps": {
+        "fontFamily": "JetBrains Mono",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "lineHeight": "16px",
+        "letterSpacing": "0.2em"
+      }
+    },
+    "spacing": {
+      "container-max": "1440px",
+      "gutter": "32px",
+      "margin-desktop": "80px",
+      "section-padding": "120px",
+      "unit": "8px"
+    },
+    "headlineFontFamily": "Montserrat",
+    "bodyFontFamily": "Hanken Grotesk",
+    "labelFontFamily": "Jetbrains Mono"
+  }
+}

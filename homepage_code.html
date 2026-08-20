@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AVENTRA - Creative Advertising &amp; Media</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&amp;family=JetBrains+Mono:wght@500&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-bright": "#393939",
+                    "surface": "#131313",
+                    "on-tertiary-container": "#4775da",
+                    "primary-container": "#0a0a0a",
+                    "tertiary-fixed": "#dae2ff",
+                    "error": "#ffb4ab",
+                    "tertiary-fixed-dim": "#b1c5ff",
+                    "on-surface-variant": "#c4c7c7",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "secondary-fixed": "#e2e2e2",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-primary-fixed": "#1c1b1b",
+                    "primary-fixed-dim": "#c9c6c5",
+                    "on-secondary": "#2f3131",
+                    "on-primary-container": "#7b7979",
+                    "error-container": "#93000a",
+                    "primary-fixed": "#e5e2e1",
+                    "inverse-primary": "#5f5e5e",
+                    "on-tertiary-fixed-variant": "#00419e",
+                    "on-error": "#690005",
+                    "primary": "#c9c6c5",
+                    "outline-variant": "#444748",
+                    "surface-dim": "#131313",
+                    "on-tertiary-fixed": "#001946",
+                    "surface-container-low": "#1b1c1c",
+                    "surface-container": "#1f2020",
+                    "on-secondary-fixed-variant": "#454747",
+                    "on-tertiary": "#002c70",
+                    "tertiary": "#b1c5ff",
+                    "surface-variant": "#353535",
+                    "surface-tint": "#c9c6c5",
+                    "inverse-surface": "#e4e2e1",
+                    "secondary-container": "#454747",
+                    "on-primary": "#313030",
+                    "on-secondary-container": "#b5b5b5",
+                    "outline": "#8e9192",
+                    "surface-container-highest": "#353535",
+                    "surface-container-lowest": "#0e0e0e",
+                    "on-background": "#e4e2e1",
+                    "inverse-on-surface": "#303030",
+                    "on-surface": "#e4e2e1",
+                    "secondary": "#c6c6c6",
+                    "secondary-fixed-dim": "#c6c6c6",
+                    "surface-container-high": "#2a2a2a",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-container": "#000822",
+                    "background": "#0a0a0a" /* Override for absolute black */
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px", /* Sharp corners override */
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "32px",
+                    "unit": "8px",
+                    "container-max": "1440px",
+                    "margin-desktop": "80px",
+                    "section-padding": "120px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Hanken Grotesk"],
+                    "headline-lg": ["Montserrat"],
+                    "display-lg-mobile": ["Montserrat"],
+                    "body-md": ["Hanken Grotesk"],
+                    "display-sm": ["Montserrat"],
+                    "label-caps": ["JetBrains Mono"],
+                    "display-lg": ["Montserrat"],
+                    "headline-md": ["Montserrat"]
+            },
+            "fontSize": {
+                    "body-lg": ["20px", {"lineHeight": "32px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "display-sm": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.2em", "fontWeight": "500"}],
+                    "display-lg": ["84px", {"lineHeight": "92px", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "letterSpacing": "0em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        /* Custom Utilities for strict adherence */
+        .glass-nav { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .border-platinum { border-color: rgba(255, 255, 255, 0.1); }
+        .hover-electric-blue:hover { background-color: #4775da; color: #fff; border-color: #4775da; }
+        .hover-electric-text:hover { color: #4775da; }
+        .focus-electric-border:focus { border-color: #4775da; box-shadow: none; outline: none; }
+        
+        /* Smooth scrolling */
+        html { scroll-behavior: smooth; }
+        
+        /* Button transition override */
+        .btn-primary {
+            transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+        .btn-primary:hover {
+            padding-left: 2rem;
+            padding-right: 2rem;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface antialiased font-body-md overflow-x-hidden selection:bg-on-tertiary-container selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-desktop py-6 max-w-container-max mx-auto bg-surface/5 dark:bg-surface/5 glass-nav border-b border-platinum">
+<div class="font-headline-md text-headline-md tracking-tighter text-on-surface dark:text-on-surface uppercase">
+            AVENTRA
+        </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface-variant/80 hover:text-on-surface transition-colors duration-300 font-label-caps text-label-caps uppercase" href="#work">Work</a>
+<a class="text-on-surface-variant/80 hover:text-on-surface transition-colors duration-300 font-label-caps text-label-caps uppercase" href="#services">Services</a>
+<a class="text-on-surface-variant/80 hover:text-on-surface transition-colors duration-300 font-label-caps text-label-caps uppercase" href="#process">Process</a>
+<a class="text-on-surface-variant/80 hover:text-on-surface transition-colors duration-300 font-label-caps text-label-caps uppercase" href="#pricing">Pricing</a>
+<a class="text-on-surface-variant/80 hover:text-on-surface transition-colors duration-300 font-label-caps text-label-caps uppercase" href="#about">About</a>
+<a class="text-on-surface-variant/80 hover:text-on-surface transition-colors duration-300 font-label-caps text-label-caps uppercase" href="#contact">Contact</a>
+</div>
+<a class="btn-primary bg-primary text-background font-label-caps text-label-caps uppercase px-6 py-3 hover-electric-blue scale-95 duration-200 ease-in-out border border-transparent" href="#contact">
+            Start a Project
+        </a>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center justify-center pt-24 overflow-hidden border-b border-platinum">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-background/80 z-10"></div> <!-- Dark overlay -->
+<img alt="Cinematic hero background" class="w-full h-full object-cover object-center opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJCqxBRzWABmwPJD9j5XlLVmsNff7L9AfYJf1U7JkWWIT-pE9f_eThZb1EUQEnRfUmlHtHE3-FFEx6rAhqqP8qWAArTHiXYp7EAtciSJSAXZg-QIfbdgb0_zkL62sg_wMFkeHnyA51QJy3L0asctvD1pY2nyB7Fv_3oLb7Ah699XhRWjuUvCrVaVphajerLbosrP3DwOz5a35o2h1S2gBKYq4hbHwyYBD89DDa1O6YA14vEuBQ7iEwOg"/>
+</div>
+<div class="relative z-20 w-full max-w-container-max mx-auto px-margin-desktop text-center flex flex-col items-center">
+<!-- Hero Logo -->
+<div class="mb-12 w-64 md:w-96">
+<img alt="AVENTRA Logo" class="w-full h-auto drop-shadow-2xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2tRC9ejsd8AH49d8qJq_-cF-PPXJjzkSaClZ7_k-R3JAb6wxftpU8QEH6YGfs1yBAYw71KAjJPTIA_I3n8KR0Qprygw57S-zg4U9dg0j69tKKafMu4-jmCT6hPIjv8lWgDoEl-DYvnRfmx6_B3ov7ES3oYfZqDQKRczVDBAnXCthNErkS4GKeqsshwcI69fKGZ9rW9bzBs_nrlPC54qxc9OOndc1Ho754Rm4mskzKaGGTb-nb26WcdBMEylDdJfTMOnk"/>
+</div>
+<div class="border border-platinum bg-surface/30 glass-nav px-4 py-2 mb-8 inline-flex items-center gap-3">
+<span class="w-2 h-2 bg-on-tertiary-container rounded-full animate-pulse"></span>
+<span class="font-label-caps text-label-caps uppercase text-primary tracking-widest">FIRST CUSTOMER OFFER — 50% OFF</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant line-through border-l border-platinum pl-3 ml-1">₹2,000 / AD</span>
+<span class="font-label-caps text-label-caps font-bold text-on-surface">₹999 / AD</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface max-w-5xl mb-6">
+                Your Business Deserves a Powerful Advertisement.
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-12">
+                We create AI-powered advertisements that transform products, services and ideas into premium cinematic marketing experiences.
+            </p>
+<div class="flex flex-col sm:flex-row gap-6">
+<a class="btn-primary bg-primary text-background font-label-caps text-label-caps uppercase px-8 py-4 hover-electric-blue border border-transparent tracking-widest" href="#pricing">
+                    Start Your Advertisement
+                </a>
+<a class="border border-platinum text-primary font-label-caps text-label-caps uppercase px-8 py-4 hover:bg-surface transition-colors duration-300 tracking-widest flex items-center gap-2" href="#work">
+                    View Our Work <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</header>
+<!-- WHAT IS AVENTRA -->
+<section class="py-section-padding border-b border-platinum" id="about">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<h2 class="font-display-sm text-display-sm text-on-surface mb-16 max-w-4xl">
+                We Don't Just Create Videos.<br/><span class="text-on-surface-variant">We Create Advertising.</span>
+</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-0 border-t border-l border-platinum">
+<!-- Pillar 1 -->
+<div class="p-8 border-b border-r border-platinum hover:bg-surface transition-colors duration-500 group">
+<span class="material-symbols-outlined text-4xl mb-6 text-on-surface-variant group-hover:text-on-tertiary-container transition-colors">psychology</span>
+<h3 class="font-headline-md text-headline-md mb-4">AI Creative Technology</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Leveraging state-of-the-art generative models to produce visuals that were previously impossible at scale.</p>
+</div>
+<!-- Pillar 2 -->
+<div class="p-8 border-b border-r border-platinum hover:bg-surface transition-colors duration-500 group">
+<span class="material-symbols-outlined text-4xl mb-6 text-on-surface-variant group-hover:text-on-tertiary-container transition-colors">movie</span>
+<h3 class="font-headline-md text-headline-md mb-4">STORY Cinematic Storytelling</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Every frame is crafted with narrative intent, building emotional connection with your audience.</p>
+</div>
+<!-- Pillar 3 -->
+<div class="p-8 border-b border-r border-platinum hover:bg-surface transition-colors duration-500 group">
+<span class="material-symbols-outlined text-4xl mb-6 text-on-surface-variant group-hover:text-on-tertiary-container transition-colors">diamond</span>
+<h3 class="font-headline-md text-headline-md mb-4">DESIGN Premium Visuals</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">An uncompromising commitment to luxury aesthetics, high contrast, and immaculate detailing.</p>
+</div>
+<!-- Pillar 4 -->
+<div class="p-8 border-b border-r border-platinum hover:bg-surface transition-colors duration-500 group">
+<span class="material-symbols-outlined text-4xl mb-6 text-on-surface-variant group-hover:text-on-tertiary-container transition-colors">monitoring</span>
+<h3 class="font-headline-md text-headline-md mb-4">IMPACT Business Focused</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Visuals designed not just to look beautiful, but to convert viewers into customers.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- SERVICES -->
+<section class="py-section-padding border-b border-platinum" id="services">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex justify-between items-end mb-16">
+<h2 class="font-display-sm text-display-sm text-on-surface">Capabilities</h2>
+<a class="hidden md:inline-flex border-b border-platinum pb-1 font-label-caps text-label-caps uppercase hover-electric-text transition-colors" href="#contact">Discuss a Project</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Service Card -->
+<div class="group relative border border-platinum h-96 overflow-hidden flex flex-col justify-end p-8 hover:border-on-tertiary-container transition-colors duration-500 cursor-pointer">
+<div class="absolute inset-0 bg-surface z-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-30 group-hover:opacity-50 transition-opacity duration-500 z-0" data-alt="A highly detailed cinematic shot of glowing fiber optic cables representing AI technology, dark moody lighting, deep electric blue accents against primary black, macro photography style, hyper-realistic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-l5sv3Pp8vhVda1WliykbwlbuRz5ume1ZXq3JVkQQHpqBZCbGNp6_V5GTojLLO7FqQXfQynqTLcMa4uEbWaN7Hym91sXTO68yXNVMEoHjFDFQgtq8-m5S1YXVdcnURrPi1Hx4l3su9PUpUkVv9ro5D2K-0e0EQgT05DGRfwSIWV6eZXCNwrtbC8nOz8Q76HR-g3u441XjgaSkrw-3Ls0DIg8gWuwh2XaTkOoNKqdugdRfd6jCWRJDQg"/>
+<div class="relative z-20">
+<span class="font-label-caps text-label-caps text-on-tertiary-container mb-2 block uppercase">01</span>
+<h3 class="font-headline-md text-headline-md text-on-surface group-hover:translate-x-2 transition-transform duration-300">AI Video Advertisements</h3>
+</div>
+</div>
+<!-- Service Card -->
+<div class="group relative border border-platinum h-96 overflow-hidden flex flex-col justify-end p-8 hover:border-on-tertiary-container transition-colors duration-500 cursor-pointer">
+<div class="absolute inset-0 bg-surface z-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-30 group-hover:opacity-50 transition-opacity duration-500 z-0" data-alt="A luxurious product advertisement setup, a sleek dark glass bottle on a reflective obsidian surface with subtle smoke and a single hard spotlight creating intense contrast, high-end editorial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiF99Awg1B4w1Y4DQC5C6SFL5Og0Egyako5glI_xHuI1kJ32PHNQszimxp25mw1Urp_7vRRBC8bI5NExwMHeOY1inlwkxIajVolRi2NObU2t0oGmG9XLVFKSOTdXTV7tpjYyAKa3x_uzVDzk_9QlILT0_O6-CAvA0NK2pCAuJxptCETfwqIsUtFCsstV8_KtRXsh-Pn9S_YP-_R2kdofzvFrG-TuoBJyvQt-Szz8Skn0NBUtBZIt8sKQ"/>
+<div class="relative z-20">
+<span class="font-label-caps text-label-caps text-on-tertiary-container mb-2 block uppercase">02</span>
+<h3 class="font-headline-md text-headline-md text-on-surface group-hover:translate-x-2 transition-transform duration-300">Product Ads</h3>
+</div>
+</div>
+<!-- Service Card -->
+<div class="group relative border border-platinum h-96 overflow-hidden flex flex-col justify-end p-8 hover:border-on-tertiary-container transition-colors duration-500 cursor-pointer">
+<div class="absolute inset-0 bg-surface z-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-30 group-hover:opacity-50 transition-opacity duration-500 z-0" data-alt="Abstract 3D animation frame showing liquid metal forming into geometric shapes, monochromatic silver and platinum tones over a pure black void, pristine lighting, luxury tech aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAEUP5akz4tXUMyDBzAX4NANblOvxPkZGbopJsI8eovX8Xrtrl_HpmYkRiiOn6ov6U1gEF8Nsor69FJXxjYmM8uSEj0UrQxSxbLHqtljedNb8C6ylJ1YPB9swodPCFRFX4deyyF7W_qG257PmVldLKjqAFQbi9Ogo89OU4bR63tm_dwmPuanwAAGe1b0Y98ptom1yqpcyrRlPWXDPKQL0vGZVs6Jzs9Pl0gnHkViduf2nHx-5_Qg66wQ"/>
+<div class="relative z-20">
+<span class="font-label-caps text-label-caps text-on-tertiary-container mb-2 block uppercase">03</span>
+<h3 class="font-headline-md text-headline-md text-on-surface group-hover:translate-x-2 transition-transform duration-300">AI Animation</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- BEFORE / AFTER -->
+<section class="py-section-padding border-b border-platinum bg-surface-lowest">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="mb-16 max-w-3xl">
+<h2 class="font-display-sm text-display-sm text-on-surface mb-6">From Ordinary to Cinematic.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Your product already has value. We create the visual experience that makes people notice it.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-px bg-platinum/20 border border-platinum">
+<!-- Before -->
+<div class="bg-background p-12 flex flex-col items-center justify-center relative">
+<div class="absolute top-6 left-6 border border-platinum px-3 py-1 bg-surface/50 glass-nav">
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant">Before: Standard Photo</span>
+</div>
+<img class="w-full max-w-md h-auto grayscale opacity-50 my-12" data-alt="A very basic, uninspired photograph of a plain grey box sitting on a white table under flat fluorescent office lighting. No styling, no shadows, dull and lifeless presentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH2iP9feO381swEhJhQzGbKZiBIBNkBpMYV9KAGSpqy_B61Cid6TSOAJ7Anlz_vSIPzElddSbqjiSiLe19OoxVBYt2WRvUWXCYFkHwzOhjaRi0CXF1xgT-BpnZvfAplJ45CNOgmUPqZOsYkeykQrMDbCLwzcecFHdRMWfdsJv8wcsZqZouUk27GxWRXO3ZXiUe7dJn8Cle5E23cL0Vxs4NQDVPjZDomC_-cc3kbjlETZDnFG72_u4rjw"/>
+</div>
+<!-- After -->
+<div class="bg-background relative overflow-hidden group">
+<div class="absolute top-6 left-6 border border-on-tertiary-container px-3 py-1 bg-background/80 glass-nav z-20">
+<span class="font-label-caps text-label-caps uppercase text-on-tertiary-container">After: AVENTRA Ad</span>
+</div>
+<img alt="Premium transformed product ad" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-1000 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0dVI-AJr_Rb5gYSnYdhlRI5BcTVezUKK6JgGOJ26eOeSkwXX_xg7iFJWyUM-V3nzX3s222uDFATfME0YY0XbG8l4Y7JJwXax_ywDJp5Ous-mNSyjrQTsODVXOY1Y9YzKSID_l0y7PuGCgy7zTfuL1Iin-Iah4cyEsOj_m2YSWUZMLAFaRc2YEO9dH5vKvhaCBGXvzmEos_6zoCTkbgIIwqOZ8eEsV5k4WEGncqA_Kpg7NY0g1k3u3VQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent z-10 pointer-events-none"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- PORTFOLIO / WORK -->
+<section class="py-section-padding border-b border-platinum" id="work">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col lg:flex-row lg:justify-between lg:items-end mb-16 gap-8">
+<h2 class="font-display-sm text-display-sm text-on-surface">Selected Works</h2>
+<div class="flex flex-wrap gap-6 border-b border-platinum pb-2">
+<button class="font-label-caps text-label-caps uppercase text-primary border-b-2 border-primary pb-1">ALL</button>
+<button class="font-label-caps text-label-caps uppercase text-on-surface-variant hover-electric-text transition-colors">PRODUCT ADS</button>
+<button class="font-label-caps text-label-caps uppercase text-on-surface-variant hover-electric-text transition-colors">AI VIDEOS</button>
+<button class="font-label-caps text-label-caps uppercase text-on-surface-variant hover-electric-text transition-colors">BRAND CAMPAIGNS</button>
+</div>
+</div>
+<!-- Bento Grid Portfolio -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[300px]">
+<!-- Large Feature -->
+<div class="md:col-span-8 row-span-2 relative border border-platinum group overflow-hidden bg-surface">
+<img class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700" data-alt="A dramatic cinematic wide shot of a sleek futuristic electric vehicle speeding through a rain-slicked neo-noir city street at night. Neon reflections on the wet asphalt, dark moody atmosphere with striking cyan and electric blue highlights. High production value advertising style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNAZH1_-eD5VBqu0_zvLcB5u7fvDA9JYmQuVfvJ5mx_paAKXE5IgYVJUgoDYKEwWbIKWPKcbJ3JfnG8QVpDA4lTBAwHXxlXXM9NpwCX_puRtVPCvOZvNaDe1nFjbOzf-T4RBi0m_42o6VD1QwIFIE20fnoj6h5rjPOmLCWzL5y9whqmVizo0Fb9GvUl3K1uKS68q_fmwkkVPhibxEC01DkQR2gXxDks60UMlEkmcXoh-woVWlMSOsCig"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<span class="font-label-caps text-label-caps text-on-tertiary-container uppercase tracking-widest block mb-2">Automotive Campaign</span>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">E-V Velocity</h3>
+</div>
+</div>
+<!-- Small Square -->
+<div class="md:col-span-4 row-span-1 relative border border-platinum group overflow-hidden bg-surface">
+<img class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:opacity-100 transition-opacity duration-500" data-alt="Close up macro shot of an intricate luxury mechanical watch dial illuminated by a single sharp beam of light cutting through profound darkness. Platinum and silver tones, extremely high contrast, razor-sharp focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAM-6UJgqqVX5VWENZfh71V_KbxZfblVOTc8QBaYxtzHkhaTM9vtHTyeo4XDsBF6FfFtNv8Wq0AGYtkJzaU3lozpKCpCBPZG3Rhorshn69DyExVSMye4l1YgP8ukcp6DpTouA7Bxp44NjmCdPzl7s5h31YuD8j6eBOmCPcs-vJ939ErszI-MDOmxAqc7dJzb7xv7bEwBA4QOFRrJRZZJ18uBxLvva1EMHoPjeuiTV1mwo8b005EtxQenQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase block mb-1">Product Macro</span>
+<h4 class="font-headline-md text-headline-md text-sm text-on-surface">Chronos</h4>
+</div>
+</div>
+<!-- Small Square -->
+<div class="md:col-span-4 row-span-1 relative border border-platinum group overflow-hidden bg-surface">
+<img class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:opacity-100 transition-opacity duration-500" data-alt="A minimalist architectural interior shot of an ultra-modern concrete gallery space. A single vibrant red artistic object sits in the center. Volumetric lighting pouring from a skylight. Desaturated cool tones dominating the environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTysxjSUfkPGCNwd2zQaM0swpfh2l0NBIpUfEBwySvREAB_2yOX0JIECmRdLXwCHRRmB0lVZADcTUO4OCY5E6_GOxBWwvWcU6rZQ7lPhwl8_tUKrulRvH061haGmS_LGq0SrenPFSvm_wZ7gURN5Quj0rl8sFlI4WMVyUwfcAomHBGy8tnr9r2Q9zgjaFZZOpA0-DC_dzxuYWM9f-WdHm0lFUR4ZxCZLvif4XbUI4R1t-I8w0yy4fOgQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase block mb-1">Real Estate AI</span>
+<h4 class="font-headline-md text-headline-md text-sm text-on-surface">Villa Noir</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- PROCESS -->
+<section class="py-section-padding border-b border-platinum" id="process">
+<div class="max-w-container-max mx-auto px-margin-desktop text-center mb-24">
+<h2 class="font-display-sm text-display-sm text-on-surface mb-6">The Process.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">A streamlined, professional approach to delivering high-end advertising content.</p>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-0 relative">
+<!-- Connecting Line (Desktop) -->
+<div class="hidden md:block absolute top-12 left-0 w-full h-px bg-platinum/20 z-0"></div>
+<!-- Step 1 -->
+<div class="relative z-10 flex flex-col items-center text-center px-6 mb-12 md:mb-0 group">
+<div class="w-24 h-24 bg-background border border-platinum flex items-center justify-center rounded-none mb-8 group-hover:border-on-tertiary-container transition-colors duration-300 group-hover:bg-surface">
+<span class="font-label-caps text-label-caps text-xl text-on-surface">01</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-xl mb-4">Send Your Product</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Provide images or descriptions of your offering.</p>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 flex flex-col items-center text-center px-6 mb-12 md:mb-0 group">
+<div class="w-24 h-24 bg-background border border-platinum flex items-center justify-center rounded-none mb-8 group-hover:border-on-tertiary-container transition-colors duration-300 group-hover:bg-surface">
+<span class="font-label-caps text-label-caps text-xl text-on-surface">02</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-xl mb-4">Share Vision</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Brief alignment on tone, style, and platform.</p>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 flex flex-col items-center text-center px-6 mb-12 md:mb-0 group">
+<div class="w-24 h-24 bg-background border border-platinum flex items-center justify-center rounded-none mb-8 group-hover:border-on-tertiary-container transition-colors duration-300 group-hover:bg-surface">
+<span class="font-label-caps text-label-caps text-xl text-on-surface">03</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-xl mb-4">We Create</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">AI generation, cinematic editing, and sound design.</p>
+</div>
+<!-- Step 4 -->
+<div class="relative z-10 flex flex-col items-center text-center px-6 group">
+<div class="w-24 h-24 bg-background border border-on-tertiary-container flex items-center justify-center rounded-none mb-8 bg-surface">
+<span class="material-symbols-outlined text-3xl text-on-tertiary-container">download</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-xl mb-4">Receive Ad</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Final delivery in all required formats.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- PRICING -->
+<section class="py-section-padding border-b border-platinum bg-surface/30" id="pricing">
+<div class="max-w-container-max mx-auto px-margin-desktop flex flex-col lg:flex-row items-center gap-16">
+<div class="lg:w-1/2">
+<h2 class="font-display-sm text-display-sm text-on-surface mb-6">Exceptional Value for Early Adopters.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">Access agency-tier advertising without the traditional agency overhead. We are offering an exclusive rate for our first clients.</p>
+<div class="flex flex-wrap gap-4">
+<span class="border border-platinum px-4 py-2 font-label-caps text-label-caps uppercase text-on-surface-variant">No Hidden Fees</span>
+<span class="border border-platinum px-4 py-2 font-label-caps text-label-caps uppercase text-on-surface-variant">Fast Turnaround</span>
+<span class="border border-platinum px-4 py-2 font-label-caps text-label-caps uppercase text-on-surface-variant">Full Commercial Rights</span>
+</div>
+</div>
+<div class="lg:w-1/2 w-full">
+<div class="border border-platinum bg-background p-10 lg:p-16 relative shadow-2xl">
+<!-- Badge -->
+<div class="absolute -top-4 left-10 bg-on-tertiary-container px-4 py-2">
+<span class="font-label-caps text-label-caps uppercase text-white font-bold tracking-widest">50% OFF — FIRST CUSTOMER</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2 mt-4 text-on-surface">PROFESSIONAL AI AD</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-8">30 SEC – 1 MIN Cinematic Edit</p>
+<div class="flex items-end gap-4 mb-10 border-b border-platinum pb-10">
+<span class="font-display-lg text-display-lg leading-none text-on-surface">₹999</span>
+<span class="font-headline-md text-headline-md text-on-surface-variant line-through mb-2">₹2,000</span>
+</div>
+<ul class="space-y-4 mb-12">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-on-tertiary-container text-xl">check</span>
+<span class="font-body-md text-body-md text-on-surface-variant">AI-Generated High-End Visuals</span>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-on-tertiary-container text-xl">check</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Professional Cinematic Storytelling &amp; Editing</span>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-on-tertiary-container text-xl">check</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Premium Sound Design &amp; Background Track</span>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-on-tertiary-container text-xl">check</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Formats optimized for Instagram, YouTube, etc.</span>
+</li>
+</ul>
+<a class="btn-primary w-full block text-center bg-primary text-background font-label-caps text-label-caps uppercase px-8 py-5 hover-electric-blue transition-all border border-transparent tracking-widest" href="#contact">
+                        Claim My ₹999 Ad
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<!-- CONTACT FORM -->
+<section class="py-section-padding" id="contact">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 lg:grid-cols-2 gap-24">
+<div>
+<h2 class="font-display-sm text-display-sm text-on-surface mb-8">Start the Vision.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12">Submit your project details, and our creative directors will review your brief within 24 hours.</p>
+<div class="space-y-6 border-l border-platinum pl-8">
+<div>
+<h4 class="font-label-caps text-label-caps uppercase text-on-surface-variant mb-2">Email</h4>
+<p class="font-body-lg text-body-lg text-on-surface">create@aventra.media</p>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps uppercase text-on-surface-variant mb-2">Location</h4>
+<p class="font-body-lg text-body-lg text-on-surface">Global Operations (Digital First)</p>
+</div>
+</div>
+</div>
+<div>
+<form class="space-y-10">
+<div class="relative">
+<input class="block w-full border-0 border-b border-platinum bg-transparent py-4 text-on-surface font-body-lg focus:ring-0 focus-electric-border transition-colors peer placeholder-transparent" id="name" placeholder="Name" type="text"/>
+<label class="absolute left-0 top-0 font-label-caps text-label-caps uppercase text-on-surface-variant transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-body-lg peer-focus:top-0 peer-focus:text-label-caps peer-focus:text-on-tertiary-container -translate-y-full peer-placeholder-shown:translate-y-0 peer-focus:-translate-y-full pt-1" for="name">Full Name</label>
+</div>
+<div class="relative">
+<input class="block w-full border-0 border-b border-platinum bg-transparent py-4 text-on-surface font-body-lg focus:ring-0 focus-electric-border transition-colors peer placeholder-transparent" id="business" placeholder="Business" type="text"/>
+<label class="absolute left-0 top-0 font-label-caps text-label-caps uppercase text-on-surface-variant transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-body-lg peer-focus:top-0 peer-focus:text-label-caps peer-focus:text-on-tertiary-container -translate-y-full peer-placeholder-shown:translate-y-0 peer-focus:-translate-y-full pt-1" for="business">Business/Brand Name</label>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+<div class="relative">
+<input class="block w-full border-0 border-b border-platinum bg-transparent py-4 text-on-surface font-body-lg focus:ring-0 focus-electric-border transition-colors peer placeholder-transparent" id="email" placeholder="Email" type="email"/>
+<label class="absolute left-0 top-0 font-label-caps text-label-caps uppercase text-on-surface-variant transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-body-lg peer-focus:top-0 peer-focus:text-label-caps peer-focus:text-on-tertiary-container -translate-y-full peer-placeholder-shown:translate-y-0 peer-focus:-translate-y-full pt-1" for="email">Email Address</label>
+</div>
+<div class="relative">
+<input class="block w-full border-0 border-b border-platinum bg-transparent py-4 text-on-surface font-body-lg focus:ring-0 focus-electric-border transition-colors peer placeholder-transparent" id="phone" placeholder="Phone" type="tel"/>
+<label class="absolute left-0 top-0 font-label-caps text-label-caps uppercase text-on-surface-variant transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-body-lg peer-focus:top-0 peer-focus:text-label-caps peer-focus:text-on-tertiary-container -translate-y-full peer-placeholder-shown:translate-y-0 peer-focus:-translate-y-full pt-1" for="phone">Phone / WhatsApp</label>
+</div>
+</div>
+<div class="relative">
+<textarea class="block w-full border-0 border-b border-platinum bg-transparent py-4 text-on-surface font-body-lg focus:ring-0 focus-electric-border transition-colors peer placeholder-transparent resize-none" id="project" placeholder="Project Details" rows="4"></textarea>
+<label class="absolute left-0 top-0 font-label-caps text-label-caps uppercase text-on-surface-variant transition-all peer-placeholder-shown:top-4 peer-placeholder-shown:text-body-lg peer-focus:top-0 peer-focus:text-label-caps peer-focus:text-on-tertiary-container -translate-y-full peer-placeholder-shown:translate-y-0 peer-focus:-translate-y-full pt-1" for="project">Project Description &amp; Vision</label>
+</div>
+<button class="btn-primary bg-transparent text-primary font-label-caps text-label-caps uppercase px-10 py-4 hover:bg-surface border border-platinum hover:border-transparent tracking-widest mt-8 flex items-center gap-3" type="button">
+                        Submit Inquiry <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-primary-container dark:bg-primary-container w-full py-section-padding px-margin-desktop grid grid-cols-12 gap-gutter max-w-container-max mx-auto border-t border-white/5 fade-in duration-700">
+<div class="col-span-12 md:col-span-6 flex flex-col justify-between">
+<div class="font-headline-lg text-headline-lg text-on-surface dark:text-on-surface uppercase mb-8">
+                AVENTRA
+            </div>
+<p class="text-on-surface-variant font-body-md text-body-md max-w-sm">
+                © 2024 AVENTRA. All rights reserved. Crafted for the visionaries.
+            </p>
+</div>
+<div class="col-span-12 md:col-span-6 flex md:justify-end items-start gap-12 mt-12 md:mt-0">
+<div class="flex flex-col space-y-4">
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant mb-2">Socials</span>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-500 font-body-md text-body-md" href="#">Instagram</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-500 font-body-md text-body-md" href="#">Facebook</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-500 font-body-md text-body-md" href="#">WhatsApp</a>
+</div>
+<div class="flex flex-col space-y-4">
+<span class="font-label-caps text-label-caps uppercase text-on-surface-variant mb-2">Legal</span>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-500 font-body-md text-body-md" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-500 font-body-md text-body-md" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</body></html>
